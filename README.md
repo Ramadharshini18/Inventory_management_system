@@ -1,5 +1,4 @@
 # Inventory_management_system
-# Inventory Management System
 
 ## Project Overview
 The Inventory Management System is a full-stack web application developed to simplify and streamline inventory management operations. It provides an organized platform for managing products, monitoring stock levels, and maintaining inventory records efficiently.
